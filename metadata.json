@@ -1,0 +1,8 @@
+{
+  "name": "Research Paper Plagiarism Detector",
+  "description": "An AI-powered academic plagiarism scanner that cross-references papers with academic repositories and open-source databases for accurate similarity analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

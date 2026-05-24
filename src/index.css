@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@media print {
+  body {
+    background-color: #ffffff !important;
+    color: #1a202c !important;
+  }
+  
+  /* Suppress browser link references after anchor texts */
+  a[href]:after {
+    content: none !important;
+  }
+
+  /* Expand scroll container so the user can see all matched highlighted phrases in PDF */
+  .print-full-height {
+    height: auto !important;
+    max-height: none !important;
+    overflow: visible !important;
+    border: 1px solid #e2e8f0 !important;
+    background-color: #fafaf9 !important;
+    box-shadow: none !important;
+  }
+
+  /* Make sure background fills print correctly */
+  * {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+}
